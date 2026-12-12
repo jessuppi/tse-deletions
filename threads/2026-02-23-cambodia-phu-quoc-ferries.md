@@ -22,7 +22,7 @@ Moderator JonathanReez (subsequently known as MilkLife) edited the replacement q
 
 The original URL now redirects to Dernoncourt's replacement question, which retains both answers dated February 23, more than five months before the replacement was published.
 
-A similar sequence of deletion, republication and answer preservation occurred with the [Hua Hin Airport discussion](2026-07-21-hua-hin-airport.md).
+A similar sequence of deletion, republication and answer preservation occurred with the [Hua Hin Airport discussion](2026-07-21-hua-hin-airport.md) and the [airline footwear discussion](2026-07-18-flip-flops-on-airplanes.md).
 
 ## References
 
