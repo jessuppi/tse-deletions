@@ -22,6 +22,8 @@ Dernoncourt explicitly acknowledged that the question was a rephrased version of
 
 The original URL now redirects to Dernoncourt's replacement question, which retains both answers dated July 21, approximately 20 days before the replacement was published.
 
+A similar sequence of deletion, republication and answer preservation occurred with the [Cambodia–Phu Quoc ferry discussion](2026-02-23-cambodia-phu-quoc-ferries.md).
+
 ## References
 
 1. https://travel.stackexchange.com/questions/204134
