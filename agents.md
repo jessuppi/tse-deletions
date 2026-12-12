@@ -17,3 +17,13 @@
 - Apply consistent editorial standards regardless of the individuals involved.
 - Follow GitHub's Terms of Service and Acceptable Use Policies.
 - Correct inaccuracies when new evidence becomes available.
+
+## Thread Archives
+
+- Store original Travel Stack Exchange discussions in `threads/` and relevant Travel Meta discussions in `meta/`.
+- Use the original publication date and a concise description in filenames, following `YYYY-MM-DD-short-description.md`.
+- Preserve the original thread title as the H1.
+- Follow the title with compact metadata, a chronological `## Summary`, and numbered sources under `## References`.
+- Keep thread records factual and free of editorial commentary.
+- Link related repository files using relative Markdown links.
+- Preserve external source and archive URLs.
