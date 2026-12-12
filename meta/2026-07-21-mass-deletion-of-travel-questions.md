@@ -9,7 +9,7 @@
 
 On July 21, 2026, Travel Stack Exchange contributor Franck Dernoncourt questioned the removal of multiple travel questions following the deletion of their author's account.
 
-Dernoncourt identified five affected questions concerning Vietnamese visa requirements, [ferry connections between Cambodia and Vietnam](../threads/2026-02-23-cambodia-phu-quoc-ferries.md), Thailand's Destination Thailand Visa (DTV), airline footwear restrictions, and [international flights from Hua Hin Airport](../threads/2026-07-21-hua-hin-airport.md).
+Dernoncourt identified five affected questions concerning Vietnamese visa requirements, [ferry connections between Cambodia and Vietnam](../threads/2026-02-23-cambodia-phu-quoc-ferries.md), Thailand's Destination Thailand Visa (DTV), [airline footwear restrictions](../threads/2026-07-18-flip-flops-on-airplanes.md), and [international flights from Hua Hin Airport](../threads/2026-07-21-hua-hin-airport.md).
 
 Moderator JonathanReez (subsequently known as MilkLife) responded that moderators and Stack Exchange administrators strongly suspected the contributions originated from an individual accused of repeatedly abusing Stack Exchange websites through multiple accounts.
 
