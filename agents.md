@@ -13,9 +13,9 @@
 
 ## Editorial Approach
 
-- **Thread and Meta archives:** Preserve factual, chronological accounts without editorial commentary.
-- **Moderator profiles:** Provide evidence-based investigative narratives that identify significant conduct, inconsistencies, policy departures, and recurring patterns.
-- **Repository introduction:** Clearly communicate the investigation's purpose, scope, and public-interest significance.
+- Keep individual thread and Meta records factual, chronological, and free of editorial commentary.
+- Use the README to present investigative findings, recurring patterns, policy inconsistencies, and the public-interest implications of documented moderation practices.
+- Identify moderators by name when their involvement is supported by evidence.
 - Use direct language when supported by evidence. Avoid euphemisms that obscure the nature or consequences of documented conduct.
 - Do not dilute legitimate criticism merely because it concerns an identifiable individual.
 
@@ -40,10 +40,12 @@
 
 ## Thread Archives
 
+- Maintain only the `threads/` and `meta/` directories unless explicitly instructed otherwise.
 - Store original Travel Stack Exchange discussions in `threads/` and relevant Travel Meta discussions in `meta/`.
 - Use the original publication date and a concise description in filenames, following `YYYY-MM-DD-short-description.md`.
 - Preserve the original thread title as the H1.
 - Follow the title with compact metadata, a chronological `## Summary`, and numbered sources under `## References`.
 - Keep thread records factual and free of editorial commentary.
-- Link related repository files using relative Markdown links.
+- Avoid duplicating detailed incident narratives across files. Cross-reference related records using relative Markdown links.
 - Preserve external source and archive URLs.
+- Update the corresponding chronological README index whenever adding a new archive record.
