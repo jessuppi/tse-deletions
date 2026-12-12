@@ -5,3 +5,15 @@ An independent archive documenting content deletions, censorship and moderation 
 This project examines the transparency, consistency and accountability of moderation decisions, including the removal of questions, answers and comments concerning matters of public interest.
 
 Where evidence permits, individual moderation decisions are attributed to the moderators responsible. The archive also examines recurring patterns, stated justifications and the consequences of these decisions for users and the wider community.
+
+## Threads
+
+| Date | Thread | Status | Deleted by |
+|---|---|---|---|
+| 2026-11-14 | [Posted Schengen visa pic on Reddit](threads/2026-11-14-posted-schengen-visa-pic-on-reddit.md) | Deleted | Rory Alsop |
+
+## Meta
+
+| Date | Thread | Summary |
+|---|---|---|
+| 2026-12-07 | [Why was this question about publicly sharing a picture of a visa deleted by a mod?](meta/2026-12-07-schengen-visa-photo-deletion.md) | Franck Dernoncourt challenges the deletion of a question concerning visa security. |
