@@ -12,6 +12,7 @@ Where evidence permits, individual moderation decisions are attributed to the mo
 |---|---|---|---|
 | 2025-12-28 | [South African with expired TIE need to travel for bereavement](threads/2025-12-28-south-african-expired-tie.md) | One answer deleted | Unidentified moderator |
 | 2026-02-23 | [Are there any ferries from Cambodia to Phu Quoc Island?](threads/2026-02-23-cambodia-phu-quoc-ferries.md) | Deleted and replaced | Unconfirmed |
+| 2026-07-18 | [Can you wear flip flops on an airplane (commercial flight)](threads/2026-07-18-flip-flops-on-airplanes.md) | Deleted and replaced | Unconfirmed |
 | 2026-07-21 | [Does the Hua Hin airport have any international flights?](threads/2026-07-21-hua-hin-airport.md) | Deleted and replaced | Unconfirmed |
 | 2026-11-14 | [Posted Schengen visa pic on Reddit](threads/2026-11-14-posted-schengen-visa-pic-on-reddit.md) | Deleted | Rory Alsop |
 
