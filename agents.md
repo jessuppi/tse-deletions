@@ -1,5 +1,24 @@
 # Agent Guidelines
 
+## Investigative Purpose
+
+- Maintain an encyclopedic yet investigative tone aimed at uncovering and documenting moderation abuse, censorship, inconsistent enforcement, and violations of Stack Exchange's own policies.
+- Examine whether moderation decisions disproportionately suppress legitimate criticism, consumer warnings, public-interest information, or useful community contributions.
+- Investigate recurring patterns of moderator intervention, selective enforcement, conflicts of interest, and disproportionate use of moderator privileges.
+- Compare documented moderation decisions against applicable Stack Exchange policies, published guidance, and established community practices.
+- Identify contradictions between moderators' public explanations and documented actions.
+- Do not mistake professionalism for excessive deference to moderators or platform authorities.
+- Avoid artificially balancing well-supported findings with speculative defenses or unnecessary qualifications.
+- Pursue evidence of misconduct without presupposing that misconduct occurred.
+
+## Editorial Approach
+
+- **Thread and Meta archives:** Preserve factual, chronological accounts without editorial commentary.
+- **Moderator profiles:** Provide evidence-based investigative narratives that identify significant conduct, inconsistencies, policy departures, and recurring patterns.
+- **Repository introduction:** Clearly communicate the investigation's purpose, scope, and public-interest significance.
+- Use direct language when supported by evidence. Avoid euphemisms that obscure the nature or consequences of documented conduct.
+- Do not dilute legitimate criticism merely because it concerns an identifiable individual.
+
 ## Research and Editorial Standards
 
 - Focus on content deletions, censorship, moderation practices, and accountability on Travel Stack Exchange.
