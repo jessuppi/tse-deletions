@@ -15,6 +15,7 @@ Where evidence permits, individual moderation decisions are attributed to the mo
 | 2026-06-29 | [Can a Thailand DTV visa be extended in-country at 180 days?](threads/2026-06-29-thailand-dtv-extension.md) | Deleted | Unconfirmed |
 | 2026-07-18 | [Can you wear flip flops on an airplane (commercial flight)](threads/2026-07-18-flip-flops-on-airplanes.md) | Deleted and replaced | Unconfirmed |
 | 2026-07-21 | [Does the Hua Hin airport have any international flights?](threads/2026-07-21-hua-hin-airport.md) | Deleted and replaced | Unconfirmed |
+| 2026-07-21 (reported) | [Do foreigners need a visa for Phu Quoc Island in Vietnam](threads/2026-07-21-phu-quoc-visa-requirements.md) | Deleted | Unconfirmed |
 | 2026-11-14 | [Posted Schengen visa pic on Reddit](threads/2026-11-14-posted-schengen-visa-pic-on-reddit.md) | Deleted | Rory Alsop |
 
 ## Meta
