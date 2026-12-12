@@ -3,6 +3,7 @@
 ## Research and Editorial Standards
 
 - Focus on content deletions, censorship, moderation practices, and accountability on Travel Stack Exchange.
+- Prioritize incidents from 2024 through 2026. Include older incidents when they provide meaningful historical context or establish continuity with more recent moderation practices.
 - Prioritize primary sources, including original posts, revision histories, Meta discussions, and archived material.
 - Distinguish documented facts, allegations, and investigative conclusions.
 - Attribute moderation decisions to individuals only when supported by evidence.
