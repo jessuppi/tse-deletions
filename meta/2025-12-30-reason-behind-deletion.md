@@ -7,7 +7,7 @@
 
 ## Summary
 
-On December 30, 2025, Travel Stack Exchange contributor jcaron questioned the deletion of an answer by a moderator, noting that it had received positive votes without any negative votes or comments.
+On December 30, 2025, Travel Stack Exchange contributor jcaron questioned a moderator’s deletion of an answer to [South African with expired TIE need to travel for bereavement](../threads/2025-12-28-south-african-expired-tie.md), noting that it had received positive votes without any negative votes or comments.
 
 jcaron stated that the answer did not appear to constitute spam, exceptionally low-quality content, or otherwise meet the usual grounds for deletion.
 
