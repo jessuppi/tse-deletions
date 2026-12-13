@@ -18,7 +18,7 @@ On March 4, Scira complained that his responses were being removed while account
 
 Both Scira and General Grievance subsequently participated in a [March 11 discussion concerning the removal of Thailand cannabis questions](2026-03-11-thailand-cannabis-questions.md).
 
-On March 17, General Grievance directed Scira to a related moderation discussion that had been marked as completed.
+On March 17, General Grievance directed Scira to a [related moderation discussion](2026-02-01-thailand-serial-downvoting.md) that had been marked as completed.
 
 On March 19, Scira published an answer to his own question, reporting that he had submitted a detailed complaint to Stack Exchange's Trust & Safety team during his week-long suspension. He stated that approximately two weeks later, he received confirmation that the report had been reviewed and that apparent account abuse and voting irregularities had been addressed.
 
