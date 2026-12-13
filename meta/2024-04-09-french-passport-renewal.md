@@ -8,7 +8,9 @@
 
 ## Summary
 
-On April 9, 2024, Franck Dernoncourt challenged the closure of his question concerning French passport renewal while holding a valid electronic visa linked to his previous passport number.
+On April 8, 2024, moderator Rory Alsop reviewed Franck Dernoncourt's [French passport renewal question](../threads/2024-03-15-french-passport-renewal.md) for reopening and left it closed, citing unresolved original closure reasons.
+
+On April 9, Dernoncourt challenged the closure of his question concerning French passport renewal while holding a valid electronic visa linked to his previous passport number.
 
 The question had been classified as outside Travel Stack Exchange's scope. One close voter argued that such electronic visas did not exist.
 
@@ -29,3 +31,4 @@ Dernoncourt subsequently asked Alsop why the example was unrelated. No further r
 1. https://travel.meta.stackexchange.com/questions/8692
 2. https://travel.stackexchange.com/questions/187939
 3. https://travel.stackexchange.com/questions/187965
+4. https://travel.stackexchange.com/posts/187939/timeline
