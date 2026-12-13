@@ -23,6 +23,7 @@ Where evidence permits, individual moderation decisions are attributed to the mo
 
 | Date | Thread | Summary |
 |---|---|---|
+| 2025-07-06 | [What is wrong with my question?](meta/2025-07-06-airplane-screen-distractions.md) | Tim Campion challenges the migration of his air travel question to Lifehacks and alleges that Rory Alsop deleted comments about the applicable rules. |
 | 2025-12-30 | [What’s the reason behind this deletion?](meta/2025-12-30-reason-behind-deletion.md) | jcaron questions an answer’s deletion. Rory Alsop explains that the answer was among posts flagged for suspected AI generation or plagiarism. |
 | 2026-02-01 | [Serial down-voting about topics involving Thailand (abuse)](meta/2026-02-01-thailand-serial-downvoting.md) | Ryan Vasiya reports that Stack Exchange restored his reputation points after serial downvoting and raises concerns about similar voting on Thailand-related posts. |
 | 2026-02-01 | [Policy about linking or not linking some type of sites](meta/2026-02-01-linking-to-scam-websites.md) | Ryan Vasiya proposes displaying suspicious URLs as non-clickable text. Rory Alsop objects to using inline code for this purpose. |
