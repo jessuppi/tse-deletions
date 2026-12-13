@@ -12,7 +12,7 @@ On June 12, 2025, Jesse Nickles asked how much the Thailand Digital Arrival Card
 
 Nickles simultaneously published an answer explaining that the government registration service was free, directing travelers to Thailand's official immigration website and warning about misleading third-party services charging between $8 and more than $100.
 
-The question was closed as a duplicate of a separate discussion about avoiding TDAC scams and fraudulent websites.
+The question was closed as a duplicate of a [separate discussion about avoiding TDAC scams and fraudulent websites](2025-06-04-thailand-tdac-scams.md).
 
 Nickles [challenged the closure on Travel Meta](../meta/2025-06-12-thailand-tdac-duplicates.md) later that day.
 
