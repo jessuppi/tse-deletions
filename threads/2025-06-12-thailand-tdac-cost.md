@@ -18,7 +18,17 @@ Nickles [challenged the closure on Travel Meta](../meta/2025-06-12-thailand-tdac
 
 On June 13, moderator Rory Alsop moved the question's comments to chat.
 
-On June 15, at 17:09 UTC, Alsop edited Nickles's answer. Fourteen minutes later, Alsop publicly warned Nickles that much of his activity bordered on spam and that he risked being blocked as a spammer.
+On June 15, at 17:09 UTC, Alsop edited Nickles's answer, describing the changes as “Removed unneeded self-promoting links.”
+
+The three links removed from the answer directed readers to other Travel Stack Exchange discussions concerning:
+
+- Thailand's official TDAC website.
+- Instructions for completing the TDAC arrival form.
+- Differences between Thailand's TDAC and ETA programs.
+
+Alsop replaced the first link with Thailand's official immigration website and removed the remaining two hyperlinks.
+
+At 17:23 UTC, fourteen minutes after editing the answer, Alsop publicly warned Nickles that much of his activity bordered on spam and that he risked being blocked as a spammer.
 
 The community subsequently reviewed the question for reopening and left it closed. The original question and answer remain publicly accessible.
 
@@ -27,3 +37,7 @@ The community subsequently reviewed the question for reopening and left it close
 1. https://travel.stackexchange.com/questions/198996
 2. https://travel.stackexchange.com/questions/198663
 3. https://travel.meta.stackexchange.com/questions/8887
+4. https://travel.stackexchange.com/posts/198997/revisions
+5. https://travel.stackexchange.com/questions/198513
+6. https://travel.stackexchange.com/questions/198549
+7. https://travel.stackexchange.com/questions/198760
