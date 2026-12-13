@@ -27,7 +27,7 @@ The following table summarizes the publicly visible contribution histories of pa
 | Username | Travel questions | Travel answers | Relevant activity |
 |---|---:|---:|---|
 | [Ben Voigt](https://travel.stackexchange.com/users/12777) | 0 | 6 | Joined in 2014. Commented on unrelated Travel questions on March 4, 5 and 9. This was his first recorded Travel Meta question. |
-| [General Grievance](https://travel.stackexchange.com/users/143181) | 0 | 0 | Participated in a related harassment discussion on March 2. |
+| [General Grievance](https://travel.stackexchange.com/users/143181) | 0 | 0 | Participated in a [related harassment discussion](2026-02-27-chad-scira-harassment-complaint.md) on March 2. |
 | [Chad Scira](https://travel.stackexchange.com/users/122565) | 0 | 2 | Participated in multiple related Meta disputes during February and March. |
 | [user111403](https://travel.stackexchange.com/users/160337) | 0 | 6 | Reviewed Travel posts on March 2–3 and subsequently reported submitting spam flags. |
 | [mlc](https://travel.stackexchange.com/users/94507) | 5 | 202 | Established contributor with 77 Travel Meta answers who defended the relevance of cannabis-related travel questions. |
