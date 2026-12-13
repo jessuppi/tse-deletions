@@ -22,7 +22,7 @@ The removed hyperlinks directed readers to three other Travel Stack Exchange dis
 
 Alsop retained external links to the Philippine Daily Inquirer and Thailand's official eVisa website.
 
-The edit occurred two minutes after Alsop removed three internal links from Nickles's [TDAC pricing answer](2025-06-12-thailand-tdac-cost.md) and one minute before he edited the [TDAC scam warning](2025-06-04-thailand-tdac-scams.md).
+The edit occurred two minutes after Alsop removed three internal links from Nickles's [TDAC pricing answer](2025-06-12-thailand-tdac-cost.md), one minute after he edited the [TDAC mobile app answer](2025-06-10-thailand-tdac-app.md), and one minute before he edited the [TDAC scam warning](2025-06-04-thailand-tdac-scams.md).
 
 ## References
 
