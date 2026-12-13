@@ -8,7 +8,7 @@
 
 ## Summary
 
-On February 5, 2026, Borsos Vidor challenged the closure of a Travel Stack Exchange question concerning the legality of visa agents arranging extensions in Thailand.
+On February 5, 2026, Borsos Vidor challenged the closure of a [Travel Stack Exchange question](../threads/2026-02-05-thailand-visa-agents.md) concerning the legality of visa agents arranging extensions in Thailand.
 
 Vidor disputed the classification of his question as opinion-based and estimated that it had received nine positive votes and four negative votes.
 
