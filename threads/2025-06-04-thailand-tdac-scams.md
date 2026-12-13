@@ -21,7 +21,7 @@ On June 12, a [separate question about TDAC pricing](2025-06-12-thailand-tdac-co
 
 On June 15, at 16:56 UTC, moderator Willeke locked the question, citing a content dispute.
 
-At 17:12 UTC, moderator Rory Alsop replaced an internal link concerning mandatory TDAC registration with a direct link to Thailand's immigration website.
+At 17:12 UTC, one minute after editing Nickles's [answer comparing TDAC and ETA](2025-06-06-thailand-tdac-eta.md), moderator Rory Alsop replaced an internal link concerning mandatory TDAC registration with a direct link to Thailand's immigration website.
 
 At 17:13 UTC, Alsop removed two additional links from Nickles's answer, describing the edit as “removal of unnecessary self promotion.”
 
