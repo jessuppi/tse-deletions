@@ -24,7 +24,7 @@ The three links removed from the answer directed readers to other Travel Stack E
 
 - Thailand's official TDAC website.
 - Instructions for completing the TDAC arrival form.
-- Differences between Thailand's TDAC and ETA programs.
+- [Differences between Thailand's TDAC and ETA programs](2025-06-06-thailand-tdac-eta.md).
 
 Alsop replaced the first link with Thailand's official immigration website and removed the remaining two hyperlinks.
 
