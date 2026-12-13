@@ -8,7 +8,7 @@
 
 ## Summary
 
-On June 12, 2025, Jesse Nickles challenged the closure of his question about Thailand Digital Arrival Card (TDAC) pricing as a duplicate of a separate question about avoiding fraudulent TDAC websites.
+On June 12, 2025, Jesse Nickles challenged the closure of [his question about Thailand Digital Arrival Card (TDAC) pricing](../threads/2025-06-12-thailand-tdac-cost.md) as a duplicate of a separate question about avoiding fraudulent TDAC websites.
 
 Moderator Willeke recommended pursuing the community reopening process.
 
