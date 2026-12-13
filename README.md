@@ -10,6 +10,7 @@ Where evidence permits, individual moderation decisions are attributed to the mo
 
 | Date | Thread | Status | Deleted by |
 |---|---|---|---|
+| 2025-07-01 | [How can I avoid getting distracted by my neighbors’ screens on an airplane?](threads/2025-07-01-airplane-screen-distractions.md) | Migrated to Lifehacks | — |
 | 2025-12-28 | [South African with expired TIE need to travel for bereavement](threads/2025-12-28-south-african-expired-tie.md) | One answer deleted | Unidentified moderator |
 | 2026-02-05 (challenged) | [Is it legal for visa agents to extend your visa in Thailand?](threads/2026-02-05-thailand-visa-agents.md) | Closure disputed, subsequent availability unconfirmed | — |
 | 2026-02-23 | [Are there any ferries from Cambodia to Phu Quoc Island?](threads/2026-02-23-cambodia-phu-quoc-ferries.md) | Deleted and replaced | Unconfirmed |
