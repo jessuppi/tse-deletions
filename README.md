@@ -11,6 +11,7 @@ Where evidence permits, individual moderation decisions are attributed to the mo
 | Date | Thread | Status | Deleted by |
 |---|---|---|---|
 | 2025-06-04 | [How can I avoid Thailand TDAC scams and fake websites?](threads/2025-06-04-thailand-tdac-scams.md) | Locked by Willeke | — |
+| 2025-06-06 | [What's the difference between Thailand's TDAC and ETA?](threads/2025-06-06-thailand-tdac-eta.md) | Answer edited by Rory Alsop | — |
 | 2025-06-12 | [How much does Thailand's TDAC cost (what is the price)?](threads/2025-06-12-thailand-tdac-cost.md) | Closed as duplicate | — |
 | 2025-07-01 | [How can I avoid getting distracted by my neighbors’ screens on an airplane?](threads/2025-07-01-airplane-screen-distractions.md) | Migrated to Lifehacks | — |
 | 2025-12-28 | [South African with expired TIE need to travel for bereavement](threads/2025-12-28-south-african-expired-tie.md) | One answer deleted | Unidentified moderator |
