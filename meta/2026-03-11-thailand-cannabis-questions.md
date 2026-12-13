@@ -18,7 +18,7 @@ Later that evening, Chad Scira suggested that accounts associated with the discu
 
 Scira subsequently stated that his name was repeatedly mentioned in the discussions and alleged that several contributions contained inaccurate, misleading or defamatory information.
 
-On March 12, contributor user111403 confirmed submitting spam flags against the latest questions. General Grievance subsequently reported that a related moderation discussion had been marked as completed.
+On March 12, contributor user111403 confirmed submitting spam flags against the latest questions. General Grievance subsequently reported that a [related moderation discussion](2026-02-01-thailand-serial-downvoting.md) had been marked as completed.
 
 ## Participant activity
 
