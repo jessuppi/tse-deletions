@@ -8,7 +8,7 @@
 
 ## Summary
 
-On July 6, 2025, Tim Campion challenged the migration of his question concerning distractions from neighboring passengers' screens aboard commercial flights to Lifehacks Stack Exchange.
+On July 6, 2025, Tim Campion challenged the migration of [his question](../threads/2025-07-01-airplane-screen-distractions.md) concerning distractions from neighboring passengers' screens aboard commercial flights to Lifehacks Stack Exchange.
 
 Campion questioned which Travel Stack Exchange rule justified the migration, arguing that the possibility of receiving an answer elsewhere was insufficient justification for removing the question from Travel.
 
