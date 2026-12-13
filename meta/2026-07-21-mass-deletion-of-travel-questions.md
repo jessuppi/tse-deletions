@@ -23,6 +23,8 @@ On July 27, contributor Nate Eldredge asked whether moderators would permit comm
 
 JonathanReez rejected the proposal, explaining that restoring the content would encourage further abuse. He instead suggested that trusted users recreate the deleted questions and request that existing answers be merged into the replacement threads.
 
+JonathanReez cited his [replacement question about Thailand's THIM immigration app](../threads/2026-07-25-thailand-thim-app.md) as an example. He explained that the original question came from a different user. He had substantially rewritten it and merged answers from the deleted thread into the replacement.
+
 ## References
 
 1. https://travel.meta.stackexchange.com/questions/9108
@@ -31,3 +33,4 @@ JonathanReez rejected the proposal, explaining that restoring the content would 
 4. https://travel.stackexchange.com/questions/203975
 5. https://travel.stackexchange.com/questions/204089
 6. https://travel.stackexchange.com/questions/204134
+7. https://travel.stackexchange.com/questions/204198
