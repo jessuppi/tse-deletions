@@ -14,7 +14,13 @@ The moderator message characterized these edits as excessive and argued that the
 
 Dernoncourt requested clarification regarding permissible editing frequency and cited examples of considerably higher editing activity on Stack Overflow and Super User.
 
-On April 5, contributor Starship acknowledged concerns about excessive editing but disagreed with the decision to issue a moderator warning. Starship also noted that two of Dernoncourt's edits had been rolled back.
+On April 4, at 11:59 UTC, moderator Rory Alsop reversed two of Dernoncourt's edits within the same minute.
+
+The first rollback restored the hyphenated spelling "fall-back" in a question concerning British citizens traveling to Schengen countries following Brexit.
+
+The second rollback restored unnecessary spaces in the title and body of a question concerning a low-income Indian traveler applying for a European tourist visa. It also restored the closing salutation "Thank you."
+
+On April 5, contributor Starship acknowledged concerns about excessive editing but disagreed with the decision to issue a moderator warning. Starship questioned why the second edit had been reversed.
 
 On April 7, moderator Rory Alsop defended restrictions on minor edits, citing Stack Exchange's editing guidance.
 
@@ -29,3 +35,5 @@ Thomas W. subsequently challenged Alsop's explanation of how users with establis
 ## References
 
 1. https://travel.meta.stackexchange.com/questions/8844
+2. https://travel.stackexchange.com/posts/127194/revisions
+3. https://travel.stackexchange.com/posts/149482/revisions
