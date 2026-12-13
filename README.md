@@ -10,6 +10,7 @@ Where evidence permits, individual moderation decisions are attributed to the mo
 
 | Date | Thread | Status | Deleted by |
 |---|---|---|---|
+| 2024-03-15 | [French passport renewal: Must the old passport be returned if one has a valid e-visa using the old passport's number?](threads/2024-03-15-french-passport-renewal.md) | Closed and subsequently reopened | — |
 | 2025-06-04 | [How can I avoid Thailand TDAC scams and fake websites?](threads/2025-06-04-thailand-tdac-scams.md) | Locked by Willeke | — |
 | 2025-06-06 | [What's the difference between Thailand's TDAC and ETA?](threads/2025-06-06-thailand-tdac-eta.md) | Answer edited by Rory Alsop | — |
 | 2025-06-10 | [Is there a mobile app (Android or iOS) for Thailand TDAC?](threads/2025-06-10-thailand-tdac-app.md) | Answer edited by Rory Alsop | — |
